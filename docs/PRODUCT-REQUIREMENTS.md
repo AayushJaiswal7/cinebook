@@ -4,7 +4,7 @@
 
 - Project phase: Brainstorming and product discovery
 - Status: Living document
-- Last updated: 2 December 2026
+- Last updated: 3 December 2026
 
 This document records only approved product decisions. Ideas under discussion must not be treated as requirements until the product owner approves them.
 
@@ -13,6 +13,10 @@ This document records only approved product decisions. Ideas under discussion mu
 CineBook is a movie ticket booking web application.
 
 The detailed product vision, target users, business objectives, and complete feature set have not yet been finalized.
+
+## Finalized first-version data scope
+
+CineBook manages its own sample movies, theatre listings, showtimes, and seat availability. Bookings in the first version are for demonstration.
 
 ## Finalized discovery and booking journey
 
@@ -24,7 +28,7 @@ The detailed product vision, target users, business objectives, and complete fea
 - The selected city remains visible in the application header, where the customer can change it at any time.
 - If no saved city is available, CineBook asks the customer to select one before showing city-specific movies or theatres.
 - CineBook will focus on selected major cities in India.
-- The initial list of supported cities has not yet been finalized.
+- Delhi is CineBook's first launch city and the only confirmed entry on the launch city list.
 - Exact-location features are outside the planned scope. CineBook will not request a customer's GPS location, find theatres based on proximity, or calculate the distance to a theatre.
 
 ### Browse by movie
@@ -85,7 +89,7 @@ When a customer has already selected seats in one section and attempts to select
 ## Product decisions still required
 
 - Product vision and objectives
-- Target customers and the initial supported-city list
+- Target customers and which sample Delhi theatre listings to include
 - User roles
 - Core features and boundaries
 - Complete booking journey
