@@ -45,6 +45,14 @@ No programming language, framework, database, hosting provider, payment provider
 
 The booking system must prevent one booking from containing seats from different seating sections. The exact enforcement points will be designed after the booking journey and system architecture are finalized.
 
+### Booking data
+
+CineBook manages the sample listings and seat availability for the first version. The storage and seat reservation design are open decisions.
+
 ## Technical decision record
 
-No technology stack or implementation approach has been finalized.
+### One application for the first version
+
+CineBook will build and deploy the website and server-side booking logic together as one application. The website and booking logic can be organized separately within that application.
+
+Framework, database, and hosting choices are open.
