@@ -3,10 +3,10 @@
 ## Document status
 
 - Project phase: Brainstorming and product discovery
-- Status: Technology choices not yet made
-- Last updated: 2 December 2026
+- Status: Next.js selected
+- Last updated: 13 December 2026
 
-No programming language, framework, database, hosting provider, payment provider, or other technology has been selected.
+Next.js is the approved web framework for the first version.
 
 ## Architecture principles
 
@@ -55,4 +55,4 @@ CineBook manages the sample listings and seat availability for the first version
 
 CineBook will build and deploy the website and server-side booking logic together as one application. The website and booking logic can be organized separately within that application.
 
-Framework, database, and hosting choices are open.
+Database and hosting choices are open.

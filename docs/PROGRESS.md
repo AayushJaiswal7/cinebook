@@ -4,7 +4,7 @@
 
 - Project phase: Brainstorming and product discovery
 - Implementation status: Not started and not yet authorized
-- Last updated: 3 December 2026
+- Last updated: 13 December 2026
 
 ## Completed
 
@@ -17,6 +17,7 @@
 - Confirmed Delhi as CineBook's first launch city.
 - Confirmed that CineBook will manage its own sample data for the first version.
 - Agreed to build and deploy the website and booking logic together as one application for the first version.
+- Selected Next.js as the web framework.
 - Finalized browsing by Movies or Theatres, followed by date, showtime, seat-map, and seat selection.
 - Finalized Google as the only customer sign-up and login method in the current scope.
 - Finalized guest browsing through showtime selection, with Google sign-in required before seat selection begins.
@@ -46,4 +47,4 @@ None. Product discovery is intentionally ongoing.
 
 ## Next step
 
-Discuss framework options for the first version.
+Decide which database to use for the first version.
