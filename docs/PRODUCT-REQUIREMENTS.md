@@ -4,7 +4,7 @@
 
 - Project phase: Brainstorming and product discovery
 - Status: Living document
-- Last updated: 3 December 2026
+- Last updated: 16 December 2026
 
 This document records only approved product decisions. Ideas under discussion must not be treated as requirements until the product owner approves them.
 
@@ -72,6 +72,12 @@ The seat map must show the seating sections or categories, such as Standard, Pre
 
 ## Finalized business rules
 
+### Temporary seat holds
+
+- CineBook attempts to hold the selected seats when the customer clicks **Continue**.
+- A hold covers all selected seats together. If any seat is unavailable, the attempt holds none of them and the customer can revise the selection.
+- If customers compete for the same seat at the same showtime, at most one hold succeeds for that seat.
+
 ### One seating section per booking
 
 A single booking may contain seats from only one seating section or class, such as Standard, Premium, or VIP.
@@ -93,6 +99,7 @@ When a customer has already selected seats in one section and attempts to select
 - User roles
 - Core features and boundaries
 - Complete booking journey
+- Seat-hold duration and how to evaluate a shorter timer using observed checkout behaviour
 - Payment, cancellation, and refund rules
 - Cinema, movie, show, and seat-management rules
 - Notifications and ticket delivery

@@ -3,8 +3,8 @@
 ## Document status
 
 - Project phase: Brainstorming and product discovery
-- Status: Next.js selected
-- Last updated: 13 December 2026
+- Status: Next.js and PostgreSQL selected
+- Last updated: 16 December 2026
 
 Next.js is the approved web framework for the first version.
 
@@ -55,4 +55,6 @@ CineBook manages the sample listings and seat availability for the first version
 
 CineBook will build and deploy the website and server-side booking logic together as one application. The website and booking logic can be organized separately within that application.
 
-Database and hosting choices are open.
+### PostgreSQL for booking data
+
+PostgreSQL is the approved database for the first version. The Next.js server uses it to coordinate competing seat-hold requests and to save a group hold as one all-or-nothing operation. The hosting provider is open.

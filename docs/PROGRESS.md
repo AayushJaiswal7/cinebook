@@ -4,7 +4,7 @@
 
 - Project phase: Brainstorming and product discovery
 - Implementation status: Not started and not yet authorized
-- Last updated: 13 December 2026
+- Last updated: 16 December 2026
 
 ## Completed
 
@@ -18,6 +18,8 @@
 - Confirmed that CineBook will manage its own sample data for the first version.
 - Agreed to build and deploy the website and booking logic together as one application for the first version.
 - Selected Next.js as the web framework.
+- Selected PostgreSQL as the database.
+- Approved all-or-nothing seat holds when the customer clicks Continue, with one successful claim per contested seat and showtime.
 - Finalized browsing by Movies or Theatres, followed by date, showtime, seat-map, and seat selection.
 - Finalized Google as the only customer sign-up and login method in the current scope.
 - Finalized guest browsing through showtime selection, with Google sign-in required before seat selection begins.
@@ -47,4 +49,4 @@ None. Product discovery is intentionally ongoing.
 
 ## Next step
 
-Decide which database to use for the first version.
+Define what to measure before choosing a seat-hold duration.
