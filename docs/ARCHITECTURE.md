@@ -3,7 +3,7 @@
 ## Document status
 
 - Project phase: Brainstorming and product discovery
-- Status: Next.js and PostgreSQL selected
+- Status: Next.js, PostgreSQL, and demo hosting selected
 - Last updated: 16 December 2026
 
 Next.js is the approved web framework for the first version.
@@ -57,4 +57,10 @@ CineBook will build and deploy the website and server-side booking logic togethe
 
 ### PostgreSQL for booking data
 
-PostgreSQL is the approved database for the first version. The Next.js server uses it to coordinate competing seat-hold requests and to save a group hold as one all-or-nothing operation. The hosting provider is open.
+PostgreSQL is the approved database for the first version. The Next.js server uses it to coordinate competing seat-hold requests and to save a group hold as one all-or-nothing operation.
+
+### Online demo hosting
+
+- Deploy the Next.js application on Vercel Hobby and run its server functions in Singapore (`sin1`).
+- Host PostgreSQL on Neon Free in Singapore (`aws-ap-southeast-1`).
+- A slower first request while the database wakes after inactivity is acceptable for the demo.

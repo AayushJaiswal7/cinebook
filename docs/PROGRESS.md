@@ -19,6 +19,7 @@
 - Agreed to build and deploy the website and booking logic together as one application for the first version.
 - Selected Next.js as the web framework.
 - Selected PostgreSQL as the database.
+- Selected Vercel Hobby for Next.js and Neon Free for PostgreSQL, both in Singapore. A slower first request after inactivity is acceptable for the demo.
 - Approved all-or-nothing seat holds when the customer clicks Continue, with one successful claim per contested seat and showtime.
 - Finalized browsing by Movies or Theatres, followed by date, showtime, seat-map, and seat selection.
 - Finalized Google as the only customer sign-up and login method in the current scope.
@@ -49,4 +50,4 @@ None. Product discovery is intentionally ongoing.
 
 ## Next step
 
-Define what to measure before choosing a seat-hold duration.
+Define what checkout behaviour to measure in the demo. Keep the seat-hold duration open until demo data is available.
