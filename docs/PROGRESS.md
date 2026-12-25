@@ -2,8 +2,8 @@
 
 ## Current status
 
-- Project phase: Brainstorming and product discovery
-- Implementation status: Not started and not yet authorized
+- Project phase: Product discovery and initial setup
+- Implementation status: Next.js project files restored. Dependency installation pending.
 - Last updated: 16 December 2026
 
 ## Completed
@@ -25,6 +25,7 @@
 - Finalized Google as the only customer sign-up and login method in the current scope.
 - Finalized guest browsing through showtime selection, with Google sign-in required before seat selection begins.
 - Created the six approved project documentation files.
+- Restored the Next.js App Router setup with TypeScript, React, and a CineBook placeholder page.
 
 ## In progress
 
@@ -42,7 +43,7 @@
 - Technical architecture and technology choices
 - Security, performance, and testing requirements
 - Detailed implementation roadmap
-- Explicit authorization to begin development
+- Recover or regenerate the npm lockfile and install dependencies before running the application.
 
 ## Blockers
 

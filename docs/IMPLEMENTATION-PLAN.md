@@ -2,11 +2,11 @@
 
 ## Document status
 
-- Project phase: Brainstorming and product discovery
-- Status: Implementation not authorized
+- Project phase: Product discovery and initial setup
+- Status: Initial Next.js setup authorized
 - Last updated: 2 December 2026
 
-No development milestones or technical tasks are finalized because the product requirements, design system, and architecture are still being defined.
+The first milestone covers the Next.js project setup. Further milestones depend on product, design, and architecture decisions.
 
 ## Planning sequence
 
@@ -25,8 +25,9 @@ This sequence may be refined as discovery progresses. It does not authorize deve
 
 ## Current gate
 
-Remain in product discovery. Do not start implementation until the product owner explicitly approves it.
+Limit implementation to the approved project setup. Discuss further major decisions with the product owner before implementing them.
 
 ## Milestones
 
-To be defined after sufficient product and technical clarity has been reached.
+1. Initialize the Next.js application with TypeScript and React.
+2. Define subsequent milestones as product discovery progresses.

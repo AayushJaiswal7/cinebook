@@ -2,11 +2,13 @@
 
 ## Document status
 
-- Project phase: Brainstorming and product discovery
+- Project phase: Product discovery and initial setup
 - Status: Next.js, PostgreSQL, and demo hosting selected
 - Last updated: 16 December 2026
 
 Next.js is the approved web framework for the first version.
+
+The initial project uses the Next.js App Router with TypeScript and React.
 
 ## Architecture principles
 
