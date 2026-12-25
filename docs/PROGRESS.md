@@ -4,7 +4,7 @@
 
 - Project phase: Product discovery and initial setup
 - Implementation status: Next.js project files restored. Dependency installation pending.
-- Last updated: 16 December 2026
+- Last updated: 25 December 2026
 
 ## Completed
 
@@ -16,6 +16,7 @@
 - Finalized choosing a city from CineBook's predefined supported-city list.
 - Confirmed Delhi as CineBook's first launch city.
 - Confirmed that CineBook will manage its own sample data for the first version.
+- Documented how the [demo architecture](ARCHITECTURE.md) uses CineBook's Next.js server and PostgreSQL to coordinate seat holds for each showtime.
 - Agreed to build and deploy the website and booking logic together as one application for the first version.
 - Selected Next.js as the web framework.
 - Selected PostgreSQL as the database.
@@ -40,7 +41,7 @@
 - User journeys and business rules
 - Edge cases and failure scenarios
 - Design system
-- Technical architecture and technology choices
+- Remaining architecture decisions, including the database layout, Google sign-in implementation and seat release rules
 - Security, performance, and testing requirements
 - Detailed implementation roadmap
 - Recover or regenerate the npm lockfile and install dependencies before running the application.

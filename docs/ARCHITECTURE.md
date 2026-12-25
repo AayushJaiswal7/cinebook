@@ -3,12 +3,23 @@
 ## Document status
 
 - Project phase: Product discovery and initial setup
-- Status: Next.js, PostgreSQL, and demo hosting selected
-- Last updated: 16 December 2026
+- Status: Demo architecture approved in part. Only the initial Next.js files are in place.
+- Last updated: 25 December 2026
 
-Next.js is the approved web framework for the first version.
+## How the demo will work
 
-The initial project uses the Next.js App Router with TypeScript and React.
+The customer's browser talks to one Next.js application on Vercel. That application serves the website and handles booking requests. Its server uses PostgreSQL on Neon as the shared record of seat availability for each showtime.
+
+CineBook manages its own sample movies, theatres, showtimes and seats. Delhi is the first confirmed city. The demo needs no live connection to a theatre or ticketing platform. Neon hosts the database. CineBook controls which demo seats can be held or booked.
+
+### From browsing to a temporary hold
+
+1. Guests choose a supported city and browse by movie or theatre. Both paths lead to a date, a showtime and its seat map.
+2. Customers sign in with Google before selecting seats unless they are already signed in. They can choose seats from one section per booking.
+3. Selecting seats does not reserve them. When the customer clicks **Continue**, the browser asks the Next.js server to hold the whole selection for that showtime.
+4. The server uses PostgreSQL to check and claim the seats in one operation. The displayed map may already be out of date. If two customers request F7 for the same show, at most one can hold it. If the other customer requested F7 and F8 together, that attempt holds neither seat. The customer can revise the selection.
+
+The hold duration, cancellation and release rules, and steps from a hold to a confirmed booking remain open. See the [product requirements](PRODUCT-REQUIREMENTS.md) for the approved journey and [progress](PROGRESS.md) for implementation status.
 
 ## Architecture principles
 
@@ -20,18 +31,17 @@ The initial project uses the Next.js App Router with TypeScript and React.
 
 ## Areas to define
 
-- Application structure and major system parts
-- Frontend and backend technologies
-- Database and data model
-- User authentication and authorization
+- Internal organization of the Next.js application
+- Database tables and relationships
+- Google sign-in implementation and user permissions
 - Movie, cinema, auditorium, showtime, seat, booking, and payment data
-- Seat availability and temporary seat-hold behaviour
+- How PostgreSQL enforces competing holds and how holds expire or are released
 - API design
 - Payment processing
 - Ticket generation and notifications
 - Security and abuse prevention
 - Error handling, recovery, and monitoring
-- Hosting, deployment, backups, and scaling
+- Deployment process, backups, and scaling
 - Testing strategy
 
 ## Known technical constraint from product rules
@@ -47,15 +57,11 @@ The initial project uses the Next.js App Router with TypeScript and React.
 
 The booking system must prevent one booking from containing seats from different seating sections. The exact enforcement points will be designed after the booking journey and system architecture are finalized.
 
-### Booking data
-
-CineBook manages the sample listings and seat availability for the first version. The storage and seat reservation design are open decisions.
-
 ## Technical decision record
 
 ### One application for the first version
 
-CineBook will build and deploy the website and server-side booking logic together as one application. The website and booking logic can be organized separately within that application.
+CineBook will build and deploy the website and server-side booking logic together using the Next.js App Router, TypeScript and React. The website and booking logic can be organized separately within that application.
 
 ### PostgreSQL for booking data
 
