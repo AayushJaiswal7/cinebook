@@ -42,6 +42,7 @@ The product owner authorized restoration of the initial Next.js setup only. Keep
 - Keep each commit focused on one decision in one file. Split separate decisions in the same file and changes across multiple files into as many commits as needed.
 - Use `feat(<exact file path from the repository root>): <short summary>` for every commit. Include the filename and extension, and use forward slashes for directories.
 - Keep the summary short and specific. For example, `feat(docs/ARCHITECTURE.md): define one seating layout per screen`.
+- Keep commits local. Never push unless the user explicitly asks you to push. A request to commit alone does not authorize a push.
 
 ## Approved documentation set
 
