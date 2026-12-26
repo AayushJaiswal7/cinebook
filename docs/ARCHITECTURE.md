@@ -71,6 +71,8 @@ PostgreSQL is the approved database for the first version. The Next.js server us
 
 For the first version, CineBook stores each theatre location as an independent record with its full display name. The name can include the chain name. There is no separate theatre chain table.
 
+Each theatre has a custom ID based on its city, PIN code and locality. The exact format and how to distinguish theatres that share these details are still under discussion.
+
 ### Online demo hosting
 
 - Deploy the Next.js application on Vercel Hobby and run its server functions in Singapore (`sin1`).
