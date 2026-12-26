@@ -37,6 +37,10 @@ The product owner authorized restoration of the initial Next.js setup only. Keep
 - Preserve existing user work and avoid unrelated changes.
 - Verify completed implementation work in proportion to its risk.
 
+## Commits and pushes
+
+- Keep each commit focused on one decision in one file. Split separate decisions in the same file and changes across multiple files into as many commits as needed.
+
 ## Approved documentation set
 
 Maintain only these six documentation files:
