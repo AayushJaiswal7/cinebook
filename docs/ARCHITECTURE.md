@@ -73,6 +73,10 @@ For the first version, CineBook stores each theatre location as an independent r
 
 Each theatre has a custom ID based on its city, PIN code and locality. The exact format and how to distinguish theatres that share these details are still under discussion.
 
+### One custom seating layout per screen
+
+Each screen has one custom layout for all its shows. It can have aisles, gaps and rows of different lengths. The layout defines where seats are located and which section each seat belongs to. Seat availability is tracked separately for each showtime.
+
 ### Online demo hosting
 
 - Deploy the Next.js application on Vercel Hobby and run its server functions in Singapore (`sin1`).
