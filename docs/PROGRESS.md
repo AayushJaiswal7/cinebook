@@ -43,6 +43,7 @@
 - Sample Delhi theatre listings
 - Product scope and feature priorities
 - User journeys and business rules
+- Decide what checkout behaviour to measure in the demo. Keep the seat-hold duration open until demo data is available.
 - Edge cases and failure scenarios
 - Design system
 - Remaining architecture decisions, including the database layout, Google sign-in implementation and seat release rules
@@ -56,4 +57,4 @@ None. Product discovery is intentionally ongoing.
 
 ## Next step
 
-Define what checkout behaviour to measure in the demo. Keep the seat-hold duration open until demo data is available.
+Review the theatre management columns and the proposed ID format for theatres that share a city, PIN code and locality.
