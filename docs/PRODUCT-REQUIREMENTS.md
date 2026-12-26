@@ -4,7 +4,7 @@
 
 - Project phase: Brainstorming and product discovery
 - Status: Living document
-- Last updated: 16 December 2026
+- Last updated: 26 December 2026
 
 This document records only approved product decisions. Ideas under discussion must not be treated as requirements until the product owner approves them.
 
@@ -52,6 +52,8 @@ CineBook manages its own sample movies, theatre listings, showtimes, and seat av
 7. The customer selects seats from one seating section and continues with the booking.
 
 ### Seat-map requirement
+
+Each screen has one custom seating layout for all its shows. The layout can include aisles, gaps and rows of different lengths.
 
 The seat map must show the seating sections or categories, such as Standard, Premium, and VIP, and allow the customer to select seats in one section. Seat availability is tied to the selected showtime.
 
