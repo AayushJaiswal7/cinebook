@@ -6,8 +6,6 @@
 - Status: Not yet defined
 - Last updated: 2 December 2026
 
-Most visual and interaction design decisions have not yet been finalized.
-
 ## Finalized city-selection interaction
 
 - Ask the customer to select a city when no saved city is available.
