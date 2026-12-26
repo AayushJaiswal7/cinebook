@@ -4,7 +4,7 @@
 
 - Project phase: Product discovery and initial setup
 - Implementation status: Next.js project files restored. Dependency installation pending.
-- Last updated: 25 December 2026
+- Last updated: 26 December 2026
 
 ## Completed
 
@@ -16,6 +16,7 @@
 - Finalized choosing a city from CineBook's predefined supported-city list.
 - Confirmed Delhi as CineBook's first launch city.
 - Confirmed that CineBook will manage its own sample data for the first version.
+- Agreed to store each theatre location under its full name without a separate theatre chain table for the first version.
 - Documented how the [demo architecture](ARCHITECTURE.md) uses CineBook's Next.js server and PostgreSQL to coordinate seat holds for each showtime.
 - Agreed to build and deploy the website and booking logic together as one application for the first version.
 - Selected Next.js as the web framework.
