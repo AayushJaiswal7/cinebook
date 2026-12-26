@@ -34,6 +34,7 @@
 ## In progress
 
 - Exploring and defining the product vision and requirements.
+- Discussing the database tables and columns for theatre management.
 
 ## Pending
 
