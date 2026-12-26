@@ -4,7 +4,7 @@
 
 - Project phase: Product discovery and initial setup
 - Status: Demo architecture approved in part. Only the initial Next.js files are in place.
-- Last updated: 25 December 2026
+- Last updated: 26 December 2026
 
 ## How the demo will work
 
@@ -66,6 +66,10 @@ CineBook will build and deploy the website and server-side booking logic togethe
 ### PostgreSQL for booking data
 
 PostgreSQL is the approved database for the first version. The Next.js server uses it to coordinate competing seat-hold requests and to save a group hold as one all-or-nothing operation.
+
+### Theatre listings
+
+For the first version, CineBook stores each theatre location as an independent record with its full display name. The name can include the chain name. There is no separate theatre chain table.
 
 ### Online demo hosting
 
