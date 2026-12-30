@@ -77,6 +77,28 @@ Each theatre has a custom ID based on its city, PIN code and locality. The exact
 
 Each screen has one custom layout for all its shows. It can have aisles, gaps and rows of different lengths. The layout defines where seats are located and which section each seat belongs to. Seat availability is tracked separately for each showtime.
 
+### Movie management design
+
+The working schema uses `movies`, `genres`, `movie_genres`, `languages` and `movie_versions`. Movies store cast and crew as lists of names. Genres connect to movies through `movie_genres`. Each movie version references a movie and an audio language and records its 2D or 3D format. Screens record their technology separately, such as Standard, IMAX or 4DX.
+
+Shows reference a movie version and a screen. The proposed optional `subtitle_language_id` on shows references languages. Validate version and screen compatibility before scheduling.
+
+Customer visibility is calculated from active movies and eligible shows within the five-day IST window. Admin scheduling can extend beyond that window. Release date limits show dates, and eligible advance shows can be booked before release. Movie availability is city-specific.
+
+Store certification on `movie_versions` so different versions can carry different certifications. Duration handling and exact compatibility rules remain open for discussion.
+
+The working column proposal is listed below for continued review. IDs reference the corresponding tables where indicated.
+
+| Table | Proposed columns |
+|---|---|
+| movies | id, title, description, release_date, original_language_id, cast_members, directors, producers, writers, poster_url, banner_url, trailer_url, is_active, created_at, updated_at |
+| genres | id, name, is_active, created_at, updated_at |
+| movie_genres | movie_id, genre_id |
+| languages | id, name, language_code, is_active, created_at, updated_at |
+| movie_versions | id, movie_id, language_id, format, certification, duration_minutes, is_active, created_at, updated_at |
+
+Use text lists for cast and crew names. The movie and genre pair is unique. Movie version combinations are proposed to be unique by movie, language and format, subject to the decision on multiple cuts. Duration placement and supported certification values still need review.
+
 ### Online demo hosting
 
 - Deploy the Next.js application on Vercel Hobby and run its server functions in Singapore (`sin1`).

@@ -8,6 +8,11 @@
 
 ## Completed
 
+- Selected separate movie formats and auditorium technologies.
+- Selected subtitles per show.
+- Selected certification per movie version.
+- Agreed on names only for cast and crew, a unified movie catalogue, and a rolling five-day customer booking window with advance booking inside it.
+
 - Established the CineBook project name and its purpose as a movie ticket booking web application.
 - Agreed on the collaboration and documentation rules.
 - Finalized the rule that one booking may contain seats from only one seating section or class.
@@ -34,9 +39,14 @@
 ## In progress
 
 - Exploring and defining the product vision and requirements.
-- Discussing the database tables and columns for theatre management.
+- Discussing Movie Management database design.
 
 ## Pending
+
+- Confirm remaining movie decisions, starting with duration.
+- Design show scheduling, pricing, subtitle validation and screen compatibility.
+- Design customer accounts, seat holds and bookings, admission tracking, payments and billing.
+- Resolve checkout, cancellation, refund, ticket delivery and failure rules.
 
 - Product vision and objectives
 - Target users and roles
@@ -57,4 +67,4 @@ None. Product discovery is intentionally ongoing.
 
 ## Next step
 
-Review the theatre management columns and the proposed ID format for theatres that share a city, PIN code and locality.
+Discuss movie duration, then continue through the remaining database modules before implementation approval.

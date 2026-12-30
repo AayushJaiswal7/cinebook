@@ -4,7 +4,7 @@
 
 - Project phase: Product discovery and initial setup
 - Status: Initial Next.js setup authorized
-- Last updated: 2 December 2026
+- Last updated: 26 December 2026
 
 The first milestone covers the Next.js project setup. Further milestones depend on product, design, and architecture decisions.
 
@@ -31,3 +31,17 @@ Limit implementation to the approved project setup. Discuss further major decisi
 
 1. Initialize the Next.js application with TypeScript and React.
 2. Define subsequent milestones as product discovery progresses.
+
+## Database design planning
+
+Continue the design discussion in this order
+
+1. Finish Movie Management, including certification and duration.
+2. Design Show Management and pricing, including screening compatibility and subtitles.
+3. Design Customer Management and Google sign-in data.
+4. Design seat holds, bookings and shared-QR admission tracking.
+5. Design payments and billing, including failures and refunds.
+6. Review relationships, constraints and failure cases across modules.
+7. Reconcile the approved schema and product rules before requesting implementation authorization.
+
+These are planning steps. Database implementation and dependency installation remain subject to explicit approval.

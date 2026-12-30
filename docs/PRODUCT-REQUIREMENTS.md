@@ -94,6 +94,21 @@ If a customer wants seats in different sections, they must make separate booking
 
 When a customer has already selected seats in one section and attempts to select a seat in another section, CineBook should not silently remove the existing selection. The recommended interaction is to explain the restriction and let the customer either keep the current seats or clear them and switch sections. The exact wording and interaction remain to be finalized as part of the user journey and design work.
 
+### Movie catalogue and booking window
+
+- Show movies on one page. Movies with eligible shows in the selected city appear first. Active upcoming movies without eligible shows appear at the bottom.
+- Customers can search for upcoming movies. Released movies without eligible shows in the selected city are hidden from the catalogue and search. Administratively inactive movies are hidden.
+- Show all active upcoming movies without a fixed look-ahead limit.
+- Customers can see and book eligible shows for five calendar dates, including today, using IST. The window moves forward at midnight IST.
+- Advance booking is allowed when a show falls within the window, even before the movie's release date. Shows cannot be scheduled before the movie's release date. Admins can schedule shows beyond the customer window.
+- Sold-out scheduled shows remain visible with a sold-out message.
+- Cast and crew are displayed as names only.
+
+### Screening information
+
+- Movie presentation format and auditorium technology are tracked separately. Subtitles are specified per show.
+- Display the certification applicable to the selected movie version.
+
 ## Product decisions still required
 
 - Product vision and objectives
